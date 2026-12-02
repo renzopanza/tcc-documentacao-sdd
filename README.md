@@ -9,7 +9,7 @@
 
 ---
 
-## 📑 Sumário
+## Sumário
 
 - [Sobre o projeto](#-sobre-o-projeto)
 - [Repositórios relacionados](#-repositórios-relacionados)
@@ -26,7 +26,7 @@
 
 ---
 
-## 📖 Sobre o projeto
+## Sobre o projeto
 
 Este repositório serve como **documento complementar** ao seguinte Trabalho de Conclusão de Curso:
 
@@ -41,14 +41,14 @@ Este repositório serve como **documento complementar** ao seguinte Trabalho de 
 
 ---
 
-## 🔗 Repositórios relacionados
+## Repositórios relacionados
 
 - **Implementação (HOMOGENISE):** <https://github.com/evaldo/homogenise>
 - **Ontologia ONTRISCAL:** <https://github.com/renzopanza/tcc-ontologia-ontriscal>
 
 ---
 
-## 📚 Os cinco documentos do SDD
+## Os cinco documentos do SDD
 
 O Semantic Data Dictionary (SDD) é composto por cinco documentos interligados, cada um responsável por uma dimensão específica da anotação semântica do *dataset*.
 
@@ -60,7 +60,7 @@ O **Dictionary Mapping** é o documento central do SDD. Cada linha corresponde a
 - O tipo de relação semântica;
 - O esquema ao qual cada variável pertence.
 
-> 💡 É a partir do *Dictionary Mapping* que as triplas **RDF/OWL** do Grafo de Conhecimento (GC) são geradas.
+> É a partir do *Dictionary Mapping* que as triplas **RDF/OWL** do Grafo de Conhecimento (GC) são geradas.
 
 ![Especificação do Dictionary Mapping](https://github.com/renzopanza/tcc-documentacao-sdd/blob/v1.0-tcc/Especifica%C3%A7%C3%B5es/especificacao_dictionary_mapping.png)
 
@@ -100,7 +100,7 @@ O **Infosheet** é o documento de **configuração estrutural** do SDD. Ele:
 
 ---
 
-## ⚙️ Arquivo de configuração para automação do GC
+## Arquivo de configuração para automação do GC
 
 Para que o *script* `sdd2rdf.py` — responsável pela criação do arquivo `.ttl` — possa ser executado, é necessário que o projeto contenha um **arquivo de configuração inicial**.
 
@@ -116,7 +116,7 @@ O `config.ini` possui informações imprescindíveis para a execução do *scrip
 
 ---
 
-## 🚀 Passo a passo de execução
+## Passo a passo de execução
 
 O fluxograma abaixo apresenta a sequência completa para a execução da ferramenta **HOMOGENISE**:
 
@@ -124,13 +124,13 @@ O fluxograma abaixo apresenta a sequência completa para a execução da ferrame
 
 ---
 
-## 🔎 Evidências da avaliação
+## Evidências da avaliação
 
 A pasta [`evidencias/`](./evidencias/) reúne as evidências da avaliação apresentada nas Seções 3.4 e 4.3 do TCC: telas da **HOMOGENISE**, trecho do grafo gerado, consultas SPARQL com os resultados e o instrumento de avaliação. A descrição de cada arquivo está no [README da pasta](./evidencias/README.md).
 
 ---
 
-## ✍️ Autoria
+## Autoria
 
 **Renzo Faedda Panza**
 Graduando em Engenharia de Software — UniAcademia

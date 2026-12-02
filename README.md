@@ -21,6 +21,7 @@
   - [5. Infosheet](#5-infosheet)
 - [Arquivo de configuração para automação do GC](#arquivo-de-configuração-para-automação-do-gc)
 - [Passo a passo de execução](#-passo-a-passo-de-execução)
+- [Evidências da avaliação](#-evidências-da-avaliação)
 - [Autoria](#-autoria)
 
 ---
@@ -31,7 +32,7 @@ Este repositório serve como **documento complementar** ao seguinte Trabalho de 
 
 | Campo | Descrição |
 | :--- | :--- |
-| **Título** | Automação da geração de SDD e utilização em IA para TCC, integrando Ontologia e Grafos de Conhecimento |
+| **Título** | Sistematização da técnica SDD por meio da ferramenta Homogenise |
 | **Curso** | Engenharia de Software |
 | **Instituição** | Associação Propagadora Esdeva — Centro Universitário Academia (UniAcademia) |
 | **Ano** | 2026 |
@@ -120,6 +121,12 @@ O `config.ini` possui informações imprescindíveis para a execução do *scrip
 O fluxograma abaixo apresenta a sequência completa para a execução da ferramenta **HOMOGENISE**:
 
 ![Passo a passo para a execução da HOMOGENISE](https://github.com/renzopanza/tcc-documentacao-sdd/blob/v1.0-tcc/Passo%20a%20passo/fluxograma_homogenise.png)
+
+---
+
+## 🔎 Evidências da avaliação
+
+A pasta [`evidencias/`](./evidencias/) reúne as evidências da avaliação apresentada nas Seções 3.4 e 4.3 do TCC: telas da **HOMOGENISE**, trecho do grafo gerado, consultas SPARQL com os resultados e o instrumento de avaliação. A descrição de cada arquivo está no [README da pasta](./evidencias/README.md).
 
 ---
 

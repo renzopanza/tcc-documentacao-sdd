@@ -1,0 +1,10 @@
+# Quantas instâncias de cada classe da ONTRISCAL o grafo do pj2303 contém.
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+SELECT ?classe (COUNT(DISTINCT ?s) AS ?instancias)
+WHERE {
+  ?s rdf:type ?c .
+  FILTER(STRSTARTS(STR(?c), "http://hadatac.org/ont/ontriscal#"))
+  BIND(STRAFTER(STR(?c), "#") AS ?classe)
+}
+GROUP BY ?classe
+ORDER BY DESC(?instancias) ?classe

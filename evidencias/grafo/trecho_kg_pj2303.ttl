@@ -1,0 +1,41 @@
+@prefix ontriscal: <http://hadatac.org/ont/ontriscal#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix refiqda: <http://hadatac.org/ont/refiqda#> .
+@prefix schema1: <http://www.w3.org/2000/01/schema#> .
+@prefix sio: <http://semanticscience.org/resource/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ontriscal:AutomaticThinking-69755a8c4208884f2df5972418e448f4 a ontriscal:AutomaticThinking,
+        refiqda:CognitiveAspect ;
+    sio:hasUnit schema1:String ;
+    sio:hasValue "Tenho que dar certo Não sou capaz"^^xsd:string ;
+    sio:isAttributeOf ontriscal:note-49c366fa9ae0195b35bbb4c581157893 ;
+    prov:generatedAtTime "2026-03-26T21:33:32Z"^^xsd:dateTime .
+
+ontriscal:CognitiveDistortion-fb8a21843657e961b86d36598b6bf38b a ontriscal:CognitiveDistortion,
+        refiqda:CognitiveAspect ;
+    sio:hasUnit schema1:String ;
+    sio:hasValue "Após eu comer (em excesso/sem necessariamente estar com fome) penso que não deveria ter feito isso"^^xsd:string ;
+    sio:isAttributeOf ontriscal:note-49c366fa9ae0195b35bbb4c581157893 ;
+    prov:generatedAtTime "2026-03-26T21:33:32Z"^^xsd:dateTime .
+
+ontriscal:CopingStrategies-8fa461e2f9f8c46076efb8c6f9a4af11 a ontriscal:CopingStrategies,
+        refiqda:BehaviorAspects ;
+    sio:hasUnit schema1:String ;
+    sio:hasValue "costuma descontar a ansiedade na comida e muitas vezes é rude com os outros a sua volta"^^xsd:string ;
+    sio:isAttributeOf ontriscal:note-49c366fa9ae0195b35bbb4c581157893 ;
+    prov:generatedAtTime "2026-03-26T21:33:33Z"^^xsd:dateTime .
+
+ontriscal:CoreBelief-1b4f9fdb4be59fabd18f049e750def42 a ontriscal:CoreBelief,
+        refiqda:CoreBelief ;
+    sio:hasUnit schema1:String ;
+    sio:hasValue "Penso que sou incapaz."^^xsd:string ;
+    sio:isAttributeOf ontriscal:note-49c366fa9ae0195b35bbb4c581157893 ;
+    prov:generatedAtTime "2026-03-26T21:33:33Z"^^xsd:dateTime .
+
+ontriscal:note-49c366fa9ae0195b35bbb4c581157893 a ontriscal:note,
+        refiqda:Note ;
+    rdfs:label "note"^^xsd:string ;
+    prov:generatedAtTime "2026-03-26T21:33:36Z"^^xsd:dateTime .
+

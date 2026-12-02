@@ -1,0 +1,21 @@
+pj2303evidencias/
+    config/
+        CodeMappings.csv
+        Properties.csv
+        config_pj2303evidencias.ini
+        prefixes.csv
+    input/
+        CB/
+        DM/
+        Data/
+            emrMentalHealthData.csv
+        TL/
+            TimeLine.csv
+    output/
+        sparql/
+            pj2303evidenciasQuery
+        swrl/
+            pj2303evidenciasSWRL
+        trig/
+        ttl/
+            kg_pj2303evidencias.ttl

@@ -93,7 +93,7 @@ O **Infosheet** é o documento de **configuração estrutural** do SDD. Ele:
 
 - Reúne os metadados gerais do *dataset* anotado;
 - Referencia os demais documentos (*Dictionary Mapping*, *Codebook*, *Code Mapping* e *Timeline*);
-- Garante a conformidade com os princípios **FAIR** (*Findable, Accessible, Interoperable, Reusable*).
+- Sustenta a conformidade com os princípios **FAIR** (*Findable, Accessible, Interoperable, Reusable*) conforme seus campos de metadados são preenchidos.
 
 ![Especificação do Infosheet](https://github.com/renzopanza/tcc-documentacao-sdd/blob/v1.0-tcc/Especifica%C3%A7%C3%B5es/especificacao_infosheet.png)
 

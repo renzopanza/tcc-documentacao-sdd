@@ -1,0 +1,201 @@
+{
+  "projeto": "/home/claude/tcc/avaliacao/pj2303",
+  "dimensao_A_SDD": {
+    "A1_completude_estrutural": {
+      "gerados": 9,
+      "exigidos": 9,
+      "indice_pct": 100.0,
+      "detalhe": {
+        "Infosheet": "gerado",
+        "Code Mapping": "gerado",
+        "Properties": "gerado",
+        "Prefixes": "gerado",
+        "Dictionary Mapping": "gerado",
+        "Codebook": "gerado",
+        "Timeline": "gerado",
+        "Arquivo de config": "gerado",
+        "Saida TTL": "gerado"
+      }
+    },
+    "A2_conformidade_DM": {
+      "colunas_emitidas": 13,
+      "conformes": 13,
+      "fora_da_especificacao": [],
+      "indice_pct": 100.0,
+      "cobertura_do_vocabulario_pct": 81.2
+    },
+    "A3_integridade_referencial": {
+      "prefixos_declarados": 18,
+      "prefixos_usados": 5,
+      "nao_declarados": [],
+      "indice_pct": 100.0
+    },
+    "A4_aderencia_FAIR": {
+      "por_principio": {
+        "F": {
+          "preenchidos": 0,
+          "previstos": 4,
+          "indice_pct": 0.0,
+          "vazios": [
+            "Title",
+            "Identifier",
+            "Keywords",
+            "Description"
+          ]
+        },
+        "A": {
+          "preenchidos": 0,
+          "previstos": 3,
+          "indice_pct": 0.0,
+          "vazios": [
+            "Link",
+            "Date Created",
+            "Publisher"
+          ]
+        },
+        "I": {
+          "preenchidos": 0,
+          "previstos": 2,
+          "indice_pct": 0.0,
+          "vazios": [
+            "Type",
+            "Language"
+          ]
+        },
+        "R": {
+          "preenchidos": 0,
+          "previstos": 4,
+          "indice_pct": 0.0,
+          "vazios": [
+            "License",
+            "Rights",
+            "Version",
+            "Comment"
+          ]
+        }
+      },
+      "indice_pct": 0.0
+    }
+  },
+  "dimensao_B_GC": {
+    "B0_conformidade_serializacao": {
+      "arquivo": "kg_pj2303.ttl",
+      "utf8_valido": true,
+      "primeira_ocorrencia": null,
+      "bytes_invalidos": 0,
+      "nota": "A especificacao Turtle (W3C) exige codificacao UTF-8; arquivo nao conforme falha em parsers padrao."
+    },
+    "_grafo": {
+      "arquivo": "kg_pj2303.ttl",
+      "triplas": 4340
+    },
+    "B1_completude_grafo": {
+      "linhas_dataset": 26,
+      "colunas_mapeadas_no_DM": 70,
+      "celulas_anotaveis_esperadas": 404,
+      "celulas_representadas_no_grafo": 403,
+      "celulas_vazias_no_dataset": 1416,
+      "indice_pct": 99.8,
+      "colunas_com_perda": [
+        {
+          "coluna": "IntermediateBelief",
+          "celulas": 1
+        }
+      ],
+      "literais_distintos_no_grafo": 440
+    },
+    "B_namespaces": {
+      "namespace_da_ontologia": "http://ontriscal#",
+      "classes_nesse_namespace": 324,
+      "namespace_usado_pelo_grafo": "http://hadatac.org/ont/ontriscal#",
+      "divergem": true,
+      "nota": "Os dois namespaces divergem. A comparacao e feita por NOME LOCAL do termo, mas um reasoner trataria as URIs como entidades distintas: alinhar o prefixes.csv a ontologia, ou publicar a ontologia sob o namespace usado pelo grafo."
+    },
+    "B2_consistencia_vocabulario": {
+      "classes_usadas_no_GC": 47,
+      "classes_sem_declaracao_na_ontologia": 18,
+      "orfas_por_grafia_divergente": [
+        "BehaviorAspects -> BehaviorAspect (grafia divergente)",
+        "EmotionalAspects -> EmotionalAspect (grafia divergente)"
+      ],
+      "orfas_termo_inexistente": [
+        "DiaphragmaticBreathing",
+        "EmotionRegulation",
+        "IntermediateBelief",
+        "Project",
+        "Rules",
+        "SituationalAspects",
+        "Source",
+        "User",
+        "Validation",
+        "case",
+        "document",
+        "id_case",
+        "id_project",
+        "id_user",
+        "note",
+        "project"
+      ],
+      "exemplos_orfaos": [
+        "BehaviorAspects",
+        "DiaphragmaticBreathing",
+        "EmotionRegulation",
+        "EmotionalAspects",
+        "IntermediateBelief",
+        "Project",
+        "Rules",
+        "SituationalAspects",
+        "Source",
+        "User",
+        "Validation",
+        "case"
+      ],
+      "predicados_dominio_usados": 0,
+      "predicados_sem_declaracao": 0,
+      "indice_pct": 61.7,
+      "nota": "Consistencia logica formal (satisfatibilidade) exige reasoner HermiT/Pellet no Protege."
+    },
+    "B3_cobertura_conceitos": {
+      "classes_dominio_na_ontologia": 324,
+      "classes_instanciadas_no_GC": 29,
+      "indice_pct": 9.0,
+      "nao_instanciadas_exemplos": [
+        "AbusiveUseOfIllicitPsychoactiveAmputationMIAndOsteoarthritis",
+        "AcceleratedThinking",
+        "Acceptance",
+        "Adolescent",
+        "Adult",
+        "AdvancedAgeDifficultyLocomotion",
+        "AgeGroup",
+        "Aggressiveness",
+        "Agitation",
+        "Agnosia",
+        "Alcohol",
+        "AlcoholAndAlprazolam",
+        "AlcoholAndCocaine",
+        "AlcoholAndMarijuana",
+        "AlcoholAndMultipleDrugs"
+      ]
+    },
+    "B3b_cobertura_do_escopo_declarado": {
+      "prefixos_de_dominio": [
+        "ontriscal"
+      ],
+      "conceitos_declarados_no_SDD": 1,
+      "conceitos_instanciados_no_GC": 0,
+      "indice_pct": 0.0,
+      "declarados_nao_instanciados": [
+        "Treatment"
+      ],
+      "denominador_indeterminado": false,
+      "nota": "Mede o pipeline: o que o SDD declara x o que o grafo entrega. Quando o denominador e zero, os conceitos de dominio nao sao declarados explicitamente nos artefatos e sao derivados pelo conversor — nesse caso a metrica NAO se aplica e a aderencia de vocabulario (B2) e a medida valida."
+    },
+    "B4_perfil_do_grafo": {
+      "triplas_totais": 4340,
+      "sujeitos_distintos": 502,
+      "predicados_distintos": 12,
+      "classes_distintas_instanciadas": 70,
+      "prefixos_no_TTL": 42
+    }
+  }
+}

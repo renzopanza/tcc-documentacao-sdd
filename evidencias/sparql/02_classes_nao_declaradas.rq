@@ -1,0 +1,18 @@
+# Classes do namespace da ONTRISCAL usadas como rdf:type no grafo que NÃO estão
+# declaradas na ontologia (comparação por nome local, pois o grafo usa
+# http://hadatac.org/ont/ontriscal# e a ontologia, http://ontriscal#).
+# Executar sobre a união do grafo (kg_pj2303.ttl) com a ontologia (ONTRISCAL, 324 classes).
+# Resultado esperado: 18 nomes = 10 colunas estruturais + 8 termos discutidos na Seção 4.3.
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+SELECT DISTINCT ?nome
+WHERE {
+  ?s rdf:type ?c .
+  FILTER(STRSTARTS(STR(?c), "http://hadatac.org/ont/ontriscal#"))
+  BIND(STRAFTER(STR(?c), "#") AS ?nome)
+  FILTER NOT EXISTS {
+    ?d rdf:type owl:Class .
+    FILTER(STRSTARTS(STR(?d), "http://ontriscal#") && STRAFTER(STR(?d), "#") = ?nome)
+  }
+}
+ORDER BY ?nome

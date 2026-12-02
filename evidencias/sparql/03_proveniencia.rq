@@ -1,0 +1,4 @@
+# Rastreabilidade: quantos nós do grafo têm o instante de geração registrado (PROV-O).
+PREFIX prov: <http://www.w3.org/ns/prov#>
+SELECT (COUNT(DISTINCT ?s) AS ?nos_com_carimbo) (MIN(?t) AS ?primeiro) (MAX(?t) AS ?ultimo)
+WHERE { ?s prov:generatedAtTime ?t . }

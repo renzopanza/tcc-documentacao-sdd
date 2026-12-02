@@ -1,0 +1,14 @@
+# Exemplo de consulta de conteúdo: as crenças centrais registradas no grafo,
+# com a anotação de origem de cada uma. O filtro exclui as células vazias do dataset,
+# que o conversor materializa com o valor literal "nan".
+PREFIX ontriscal: <http://hadatac.org/ont/ontriscal#>
+PREFIX sio: <http://semanticscience.org/resource/>
+SELECT ?anotacao ?crenca_central
+WHERE {
+  ?x a ontriscal:CoreBelief ;
+     sio:isAttributeOf ?nota ;
+     sio:hasValue ?crenca_central .
+  FILTER(STR(?crenca_central) != "nan")
+  BIND(STRAFTER(STR(?nota), "#") AS ?anotacao)
+}
+ORDER BY ?anotacao
